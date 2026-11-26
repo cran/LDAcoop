@@ -1,4 +1,4 @@
-8bb1112bbb6a4a1eb9553cbf55dff8f9 *DESCRIPTION
+f02529e2aa613f8adbcf3df593cd3ebd *DESCRIPTION
 ec583c00d51b12d5bb2105f012644592 *NAMESPACE
 ea8eee57c78fd0e181a57c7a6d290316 *R/LDA_activity.R
 452307c84af6ecd4e8558373b316f2b6 *R/LDA_activity_single.R
@@ -11,11 +11,11 @@ d1556eb8dd5b05d91ef337bd13e010ff *R/LDA_survival_single.R
 b7a7de5a4f6714078534266c40010c53 *R/LDA_table.R
 0447b4326d2ee0192e88746e6eb7d391 *R/LDAdata.R
 ca71a59a7f761f369674927294421bd3 *README.md
-dc1317f69f51ad451b02695e4abce2e6 *build/vignette.rds
+3d8dde695933ecdfab58695ad3279fba *build/vignette.rds
 f0a6cd08b610e5afb267b36d07dbbc28 *data/LDAdata.RData
 93741d99cb3406a40e47a7d363fd7e31 *inst/doc/LDAcoop.R
 26515bf0b1721cc007a8bfc0d161cf0d *inst/doc/LDAcoop.Rmd
-3269677340dcfd93f625c05c76906edd *inst/doc/LDAcoop.html
+00348ff19d4e1b03c92676fa2e55a263 *inst/doc/LDAcoop.html
 5449ce237f3ac5a2ebd151064601c7d5 *man/LDA_activity.Rd
 86edeb798b627845cf8e33996733538d *man/LDA_activity_single.Rd
 9cdbcf337a2deddd1e63e5227e1e5a8f *man/LDA_plot.Rd
@@ -36,5 +36,5 @@ d59589864cb0529f947fd67d395f14b6 *tests/testthat/test-LDA_plot_SF.R
 e3630b4d21aa6a5b0b718a914be81aed *tests/testthat/test-LDA_prepare_plot.R
 c69cda2004c3d97b7bf2dc8c04a5435f *tests/testthat/test-LDA_survival.R
 f87bcceaaca4cf12a3e8b70f90e15a82 *tests/testthat/test-LDA_survival_single.R
-eefaa11c52930062f8396c5ecdd79929 *tests/testthat/test-LDA_table.R
+7099e7be1cc44c5ca7271c4c6b3ba43d *tests/testthat/test-LDA_table.R
 26515bf0b1721cc007a8bfc0d161cf0d *vignettes/LDAcoop.Rmd
